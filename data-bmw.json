@@ -37,13 +37,13 @@
  },
  {
   "modelo": "G 310 R",
-  "categoria": "Roadster",
+  "categoria": "Adventure",
   "preco": 38990,
   "url": "https://www.bmw-motorrad.com.br/pt/models/modeloverview.html"
  },
  {
   "modelo": "F 900 R",
-  "categoria": "Roadster",
+  "categoria": "Adventure",
   "preco": 71490,
   "url": "https://www.bmw-motorrad.com.br/pt/models/modeloverview.html"
  },
@@ -66,6 +66,12 @@
   "url": "https://www.bmw-motorrad.com.br/pt/models/modeloverview.html"
  },
  {
+  "modelo": "C 400 X",
+  "categoria": "Touring",
+  "preco": 64990,
+  "url": "https://www.bmw-motorrad.com.br/pt/models/modeloverview.html"
+ },
+ {
   "modelo": "R 12",
   "categoria": "Heritage",
   "preco": 90900,
@@ -81,12 +87,6 @@
   "modelo": "R 12 G/S",
   "categoria": "Heritage",
   "preco": 103900,
-  "url": "https://www.bmw-motorrad.com.br/pt/models/modeloverview.html"
- },
- {
-  "modelo": "C 400 X",
-  "categoria": "Scooter",
-  "preco": 64990,
   "url": "https://www.bmw-motorrad.com.br/pt/models/modeloverview.html"
  }
 ]

@@ -34,17 +34,5 @@
   "categoria": "quadriciclo",
   "preco": 50460,
   "url": "http://hisunmotors.com.br/tactic-400i-camo"
- },
- {
-  "modelo": "TACTIC 550",
-  "categoria": "quadriciclo",
-  "preco": 54000,
-  "url": "http://hisunmotors.com.br/tactic-550"
- },
- {
-  "modelo": "TACTIC 400i",
-  "categoria": "quadriciclo",
-  "preco": 40700,
-  "url": "http://hisunmotors.com.br/tactic-400i"
  }
 ]

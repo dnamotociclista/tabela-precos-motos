@@ -36,9 +36,21 @@
   "url": "https://www.ducati.com/br/pt/home"
  },
  {
-  "modelo": "Multistrada V4 Rally Adventure",
+  "modelo": "Multistrada V4 Rally",
   "categoria": "",
   "preco": 159990,
+  "url": "https://www.ducati.com/br/pt/home"
+ },
+ {
+  "modelo": "Desmo450 MX",
+  "categoria": "",
+  "preco": 99900,
+  "url": "https://www.ducati.com/br/pt/home"
+ },
+ {
+  "modelo": "Desmo450 MX Factory",
+  "categoria": "",
+  "preco": 139900,
   "url": "https://www.ducati.com/br/pt/home"
  },
  {
@@ -54,15 +66,27 @@
   "url": "https://www.ducati.com/br/pt/home"
  },
  {
-  "modelo": "Streetfighter V4 S",
+  "modelo": "Streetfighter V2",
   "categoria": "",
-  "preco": 157990,
+  "preco": 99900,
   "url": "https://www.ducati.com/br/pt/home"
  },
  {
   "modelo": "Scrambler Icon Next-Gen",
   "categoria": "",
   "preco": 79990,
+  "url": "https://www.ducati.com/br/pt/home"
+ },
+ {
+  "modelo": "Multistrada V4 Rally Adventure",
+  "categoria": "",
+  "preco": 159990,
+  "url": "https://www.ducati.com/br/pt/home"
+ },
+ {
+  "modelo": "Streetfighter V4 S",
+  "categoria": "",
+  "preco": 157990,
   "url": "https://www.ducati.com/br/pt/home"
  }
 ]
