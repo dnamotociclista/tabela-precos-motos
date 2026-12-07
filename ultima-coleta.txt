@@ -1,23 +1,205 @@
-2026-11-30T23:13:12.933Z
+2026-12-07T23:43:36.736Z
 scraper suzuki-grupo: haojue 6, suzuki 11, hisun 6, kymco 1, zontes 9
-hisun TACTIC 550: removido
-hisun TACTIC 400i: removido
 scraper shineray: shineray 8
 scraper ducati: ducati 13
-ducati Multistrada V4 Rally: novo (159990)
-ducati Desmo450 MX: novo (99900)
-ducati Desmo450 MX Factory: novo (139900)
-ducati Streetfighter V2: novo (99900)
-ducati Multistrada V4 Rally Adventure: não apareceu, mantido (1/2)
-ducati Streetfighter V4 S: não apareceu, mantido (1/2)
+ducati Multistrada V4 Rally Adventure: não apareceu, mantido (2/2)
+ducati Streetfighter V4 S: não apareceu, mantido (2/2)
 scraper harley: harley-davidson 0
 harley-davidson: coleta vazia, mantido o anterior
-scraper fipe-api: avelloz atualizados 0, bajaj atualizados 0, cfmoto atualizados 0, dafra atualizados 0, husqvarna atualizados 0, kawasaki atualizados 0, ktm atualizados 0, piaggio atualizados 0, royal-enfield atualizados 0, triumph atualizados 0, vespa atualizados 0, chamadas 210 ok 210 falhas 0
-diag honda: titulo=Access Denied texto=201
+scraper fipe-api: avelloz atualizados 3, bajaj atualizados 8, cfmoto atualizados 4, dafra atualizados 10, husqvarna atualizados 17, kawasaki atualizados 44, ktm atualizados 22, piaggio atualizados 3, royal-enfield atualizados 36, triumph atualizados 38, vespa atualizados 3, chamadas 210 ok 209 falhas 1
+avelloz AZ 01 50CC: 11625 -> 11545
+avelloz AZ 125 Alfa: 13749 -> 13777
+avelloz AZ 160 Xtreme: 19792 -> 19835
+bajaj Dominar 160: 17942 -> 17898
+bajaj Dominar 200: 19540 -> 19411
+bajaj Dominar 250: 23598 -> 23678
+bajaj Dominar 400: 27391 -> 27380
+bajaj Dominar NS160: 19518 -> 19413
+bajaj Dominar NS200: 22429 -> 22427
+bajaj Dominar NS400Z: 26671 -> 26647
+bajaj Pulsar N150: 16377 -> 16381
+cfmoto CL- C 450: 32967 -> 32912
+cfmoto CL- C Bobber 450: 33717 -> 33605
+cfmoto Ibex 450: 35967 -> 35812
+cfmoto Ibex 700: 44967 -> 44812
+dafra Adxtg 150CC: 21967 -> 21956
+dafra Adxtg 300CC: 32923 -> 32911
+dafra Citycom S 300I/300I ABS: 26341 -> 26172
+dafra Cruisym 150: 17930 -> 18015
+dafra Cruisym 300: 32950 -> 32975
+dafra Joyride 300: 28990 -> 28794
+dafra Maxsym 400 GT: 38938 -> 38925
+dafra NH 190: 19927 -> 19995
+dafra NH 300: 23950 -> 24107
+dafra NHX 190: 18983 -> 18934
+husqvarna 701 Enduro: 122997 -> 123995
+husqvarna 701 Supermoto: 104364 -> 105895
+husqvarna FC 250: 83616 -> 83826
+husqvarna FC 350: 77495 -> 79945
+husqvarna FC 450: 88182 -> 88571
+husqvarna FE 350: 89122 -> 89522
+husqvarna FE 350 Heritage: 86783 -> 88406
+husqvarna FE 450: 95156 -> 95954
+husqvarna FE 501 Heritage: 90990 -> 90490
+husqvarna Norden 901: 97450 -> 99450
+husqvarna Svartpilen 801: 76495 -> 77495
+husqvarna TC 125: 72176 -> 72083
+husqvarna TC 150: 67430 -> 68085
+husqvarna TE 150: 70826 -> 71413
+husqvarna TE 250 Heritage: 87825 -> 87201
+husqvarna TE 300: 91507 -> 88303
+husqvarna TE 300 PRO: 98990 -> 98646
+kawasaki Eliminator 500: 40102 -> 40169
+kawasaki Eliminator 500 SE: 41171 -> 41136
+kawasaki KLX 110: 18518 -> 18780
+kawasaki KLX 110R: 19319 -> 19323
+kawasaki KLX 230: 26078 -> 26203
+kawasaki KLX 300R: 31690 -> 31309
+kawasaki KX 250 X: 64221 -> 64295
+kawasaki KX 250/ 250 F: 63350 -> 62778
+kawasaki KX 450 F: 68650 -> 68395
+kawasaki KX 450 X: 70033 -> 69770
+kawasaki Ninja 300: 31161 -> 31191
+kawasaki Ninja 500: 40447 -> 40437
+kawasaki Ninja 500 SE: 44424 -> 44418
+kawasaki Ninja 650R 649CC: 53202 -> 52707
+kawasaki Ninja ZX-10/ ZX-10R 1000CC/30TH Aniv.: 137885 -> 137535
+kawasaki Ninja ZX-4R: 55900 -> 55738
+kawasaki Ninja ZX-4R SE: 57742 -> 57056
+kawasaki Ninja ZX-4RR: 58195 -> 59996
+kawasaki Ninja ZX-6R 636CC: 74953 -> 75512
+kawasaki Versys 1100: 80790 -> 80597
+kawasaki Versys 1100 Grand Tourer: 103502 -> 103139
+kawasaki Versys 650CC: 57277 -> 57359
+kawasaki Versys Tourer 650: 65626 -> 65456
+kawasaki VERSYS-X 300: 36896 -> 36529
+kawasaki VERSYS-X 300 Tourer: 40624 -> 40514
+kawasaki Vulcan S 650: 53892 -> 53637
+kawasaki Vulcan S 650 Café: 56357 -> 56218
+kawasaki Vulcan S 650 Special Edition: 54162 -> 54436
+kawasaki Z 1000: 81990 -> 84570
+kawasaki Z 1000 H2: 121305 -> 122587
+kawasaki Z 1000 R Edition: 88690 -> 88580
+kawasaki Z 1100: 77698 -> 77668
+kawasaki Z 1100 SE: 87899 -> 87850
+kawasaki Z 500: 38048 -> 38061
+kawasaki Z 500 SE: 41598 -> 41640
+kawasaki Z 650: 50295 -> 49988
+kawasaki Z 650 RS: 53264 -> 52728
+kawasaki Z 900: 63548 -> 65663
+kawasaki Z 900 R Edition: 73579 -> 73380
+kawasaki Z 900 RS: 73495 -> 72951
+kawasaki Z 900 RS Café: 74893 -> 74082
+kawasaki Z 900 RS R Edition: 75910 -> 76910
+kawasaki Z 900 RS SE: 81491 -> 81392
+kawasaki Z 900 SE: 73628 -> 73733
+ktm 890 SMT: 94966 -> 93696
+ktm 990 Duke: 85863 -> 84263
+ktm Adventure 890 R: 101378 -> 100660
+ktm Duke 390: 33949 -> 34990
+ktm EXC 150: 69447 -> 69058
+ktm EXC 300: 89395 -> 88982
+ktm EXC 300 SIX Days: 96465 -> 96286
+ktm EXC-F 250: 86172 -> 86109
+ktm EXC-F 350: 86233 -> 85500
+ktm EXC-F 350 SIX Days: 96686 -> 96434
+ktm EXC-F 450: 98410 -> 98063
+ktm EXC-F 500: 104134 -> 103536
+ktm Super Adventure 1290 R: 140326 -> 139729
+ktm Super Adventure 1290 S: 130326 -> 129993
+ktm SX 250/ SX 250 F: 81195 -> 81254
+ktm SX 300: 83096 -> 82650
+ktm SX 350 / 350 F: 87046 -> 86978
+ktm SX 450/ SX 450F: 85465 -> 85990
+ktm SX 65: 52170 -> 51850
+ktm SX 85: 59314 -> 58200
+ktm SX-F 250 Factory Edition: 138374 -> 137600
+ktm SX-F 450 Factory Edition: 142015 -> 140540
+piaggio Liberty S 150 Iget: 28149 -> 28848
+piaggio LIBERTY150: 25240 -> 25060
+piaggio MP3 530 HPE: 136160 -> 139193
+royal-enfield Classic 350 Chrome: 23934 -> 23954
+royal-enfield Classic 350 Halcyon: 23047 -> 23371
+royal-enfield Classic 350 Signals: 24501 -> 23876
+royal-enfield Classic 650 Base: 34058 -> 34239
+royal-enfield Classic 650 MID: 34825 -> 34840
+royal-enfield Classic 650 TOP: 35208 -> 35442
+royal-enfield Continental GT 650: 32974 -> 32742
+royal-enfield Continental GT 650 Custom: 32992 -> 32750
+royal-enfield Goan Classic 350 Base: 26456 -> 26473
+royal-enfield Goan Classic 350 MID: 26950 -> 26973
+royal-enfield Guerrilla 450 MID: 29329 -> 29307
+royal-enfield Guerrilla 450 Premium: 30340 -> 30470
+royal-enfield Guerrilla 450 TOP: 30083 -> 29847
+royal-enfield Himalayan 450 Base: 29967 -> 29990
+royal-enfield Himalayan 450 Premium: 33472 -> 33390
+royal-enfield Himalayan 450 TOP: 32350 -> 32172
+royal-enfield Hunter 350 Dapper: 20110 -> 20195
+royal-enfield Hunter 350 MID: 19743 -> 19758
+royal-enfield Hunter 350 Premium: 20538 -> 20562
+royal-enfield Hunter 350 TOP: 21166 -> 21190
+royal-enfield Interceptor 650 Custom: 31391 -> 31290
+royal-enfield Interceptor 650 Special Colorway: 28342 -> 28140
+royal-enfield Interceptor 650 Standard: 31350 -> 31090
+royal-enfield Interceptor Bear 650 Custom: 33941 -> 33956
+royal-enfield Interceptor Bear 650 Premium: 34491 -> 34490
+royal-enfield Interceptor Bear 650 TOP: 34608 -> 34826
+royal-enfield Meteor 350 Aurora: 26535 -> 26220
+royal-enfield Meteor 350 Fireball: 24894 -> 24832
+royal-enfield Meteor 350 Stellar: 25870 -> 25824
+royal-enfield Meteor 350 Supernova: 26570 -> 26676
+royal-enfield Shotgun 650 Base: 34240 -> 34545
+royal-enfield Shotgun 650 MID: 34490 -> 34596
+royal-enfield Shotgun 650 TOP: 35090 -> 35122
+royal-enfield Super Meteor 650 Astral: 35492 -> 35618
+royal-enfield Super Meteor 650 Celestial: 37495 -> 37643
+royal-enfield Super Meteor 650 Interstellar: 36123 -> 36310
+triumph Bonneville Bobber 1200CC: 72256 -> 72466
+triumph Bonneville Speedmaster 1200CC: 71403 -> 71405
+triumph Bonneville T100: 56653 -> 56170
+triumph Bonneville T120 Black: 64118 -> 64281
+triumph Daytona 660: 61186 -> 60803
+triumph Rocket III Storm Edition GT 2500CC: 140734 -> 140354
+triumph Rocket III Storm Edition R 2500CC: 135859 -> 135884
+triumph Scrambler 1200 X: 69880 -> 69584
+triumph Scrambler 1200 X Icon Edition: 72875 -> 72990
+triumph Scrambler 1200 XE: 82938 -> 82834
+triumph Scrambler 1200 XE Icon Edition: 83856 -> 83932
+triumph Scrambler 400 X: 32248 -> 31982
+triumph Scrambler 400 XC: 35123 -> 34985
+triumph Scrambler 900 Icon Edition: 57190 -> 57270
+triumph Scrambler 900CC: 61020 -> 61513
+triumph Speed 400: 30090 -> 30062
+triumph Speed Twin 1200CC: 74719 -> 74560
+triumph Speed Twin 1200CC RS: 76070 -> 78008
+triumph Speed Twin 900CC: 64046 -> 63285
+triumph Street Triple 765 RS: 73788 -> 73690
+triumph Street Triple 765 RX: 79188 -> 78848
+triumph Thruxton 400: 34095 -> 33872
+triumph Tiger 1200 Alpine Edition: 98884 -> 98741
+triumph Tiger 1200 Desert Edition: 106366 -> 106865
+triumph Tiger 1200 GT Explorer: 114120 -> 112000
+triumph Tiger 1200 GT PRO: 102280 -> 103250
+triumph Tiger 1200 Rally Black Edition: 93761 -> 93560
+triumph Tiger 1200 Rally Explorer: 126012 -> 125842
+triumph Tiger 660 Sport: 62492 -> 62152
+triumph Tiger 900 Alpine Edition: 83417 -> 83459
+triumph Tiger 900 Desert Edition: 88283 -> 87985
+triumph Tiger 900 GT: 72900 -> 71450
+triumph Tiger 900 GT PRO: 82063 -> 81336
+triumph Tiger 900 Rally PRO: 85788 -> 84054
+triumph Tracker 400: 30517 -> 30982
+triumph Trident 660: 56695 -> 56238
+triumph Trident 660 Triple Tribute: 52932 -> 52867
+triumph Trident 800: 62204 -> 62443
+vespa Primavera 150: 55323 -> 54930
+vespa Primavera Sport 150: 55480 -> 55085
+vespa Sprint S 150: 58261 -> 57846
+diag honda: titulo=Access Denied texto=203
 diag honda: links=0 modelos=0
 honda: coleta vazia, mantido o anterior
 diag yamaha: titulo=Access Denied texto=210 itens=0
 yamaha: coleta vazia, mantido o anterior
-bmw R 12: não apareceu, mantido (1/2)
-bmw R 18: não apareceu, mantido (1/2)
-bmw R 12 G/S: não apareceu, mantido (1/2)
+bmw R 12: não apareceu, mantido (2/2)
+bmw R 18: não apareceu, mantido (2/2)
+bmw R 12 G/S: não apareceu, mantido (2/2)
