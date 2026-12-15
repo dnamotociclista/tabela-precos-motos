@@ -70,23 +70,5 @@
   "categoria": "Touring",
   "preco": 64990,
   "url": "https://www.bmw-motorrad.com.br/pt/models/modeloverview.html"
- },
- {
-  "modelo": "R 12",
-  "categoria": "Heritage",
-  "preco": 90900,
-  "url": "https://www.bmw-motorrad.com.br/pt/models/modeloverview.html"
- },
- {
-  "modelo": "R 18",
-  "categoria": "Heritage",
-  "preco": 135900,
-  "url": "https://www.bmw-motorrad.com.br/pt/models/modeloverview.html"
- },
- {
-  "modelo": "R 12 G/S",
-  "categoria": "Heritage",
-  "preco": 103900,
-  "url": "https://www.bmw-motorrad.com.br/pt/models/modeloverview.html"
  }
 ]
